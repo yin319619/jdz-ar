@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>景德镇瓷器 · AR 模型查看</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<style>
+  :root { --ink:#1f2a33; --blue:#2a4f8f; --paper:#f3f1ec; --card:#ffffff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+         font-family: "PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif; }
+  header { padding: 28px 20px 10px; max-width: 1200px; margin: 0 auto; }
+  h1 { margin: 0 0 8px; font-size: 24px; letter-spacing: .5px; }
+  header p { margin: 0; color:#5b6670; font-size: 14px; line-height: 1.7; }
+  .grid { max-width: 1200px; margin: 0 auto; padding: 16px 20px 60px;
+          display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .card { background: var(--card); border-radius: 16px; overflow: hidden;
+          box-shadow: 0 2px 14px rgba(31,42,51,.08); display:flex; flex-direction:column; }
+  model-viewer { width: 100%; height: 300px; background: radial-gradient(circle at 50% 42%, #fbfaf7 0%, #e9e6df 100%);
+                 --poster-color: transparent; --progress-bar-color: var(--blue); --progress-bar-height: 2px; }
+  .meta { padding: 12px 14px 14px; display:flex; flex-direction:column; gap:4px; }
+  .meta b { font-size: 15px; }
+  .meta span { font-size: 12px; color:#6b7680; }
+  .hint { max-width:1200px; margin: 0 auto; padding: 0 20px; font-size: 12px; color:#8a949c; line-height:1.8; }
+</style>
+</head>
+<body>
+<header>
+  <h1>景德镇手工制瓷 · AR 模型查看</h1>
+  <p>点击右侧 <b>AR</b> 按钮把瓷器放进真实空间：安卓走 Scene Viewer / WebXR，iPhone 走 AR Quick Look。需通过 https 访问本页（本地双击打开只能看 3D，不能进 AR）。</p>
+</header>
+<div class="grid">
+
+  <div class="card"><model-viewer src="./glb/01_注壶温碗_壶.glb" ios-src="./usdz/01_注壶温碗_壶.usdz" poster="./预览/01_注壶温碗_壶.png" alt="注壶温碗·壶" camera-controls auto-rotate rotation-per-second="16deg" shadow-intensity="1" exposure="0.95" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
+    <div class="meta"><b>01 注壶温碗 · 壶</b><span>宋·景德镇窑青白釉刻划缠枝牡丹纹 ｜ 6.0万面 ｜ 高 26cm ｜ GLB 1.86MB</span></div></div>
+
+  <div class="card"><model-viewer src="./glb/02_注壶温碗_碗.glb" ios-src="./usdz/02_注壶温碗_碗.usdz" poster="./预览/02_注壶温碗_碗.png" alt="注壶温碗·碗" camera-controls auto-rotate rotation-per-second="16deg" shadow-intensity="1" exposure="0.95" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
+    <div class="meta"><b>02 注壶温碗 · 碗</b><span>宋·景德镇窑青白釉刻划缠枝牡丹纹 ｜ 6.0万面 ｜ 高 14cm ｜ GLB 1.82MB</span></div></div>
+
+  <div class="card"><model-viewer src="./glb/03_青花加广彩花卉图双耳杯.glb" ios-src="./usdz/03_青花加广彩花卉图双耳杯.usdz" poster="./预览/03_青花加广彩花卉图双耳杯.png" alt="青花加广彩花卉图双耳杯" camera-controls auto-rotate rotation-per-second="16deg" shadow-intensity="1" exposure="0.95" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
+    <div class="meta"><b>03 清 · 青花加广彩花卉图双耳杯</b><span>6.0万面 ｜ 高 10cm ｜ GLB 1.99MB</span></div></div>
+
+  <div class="card"><model-viewer src="./glb/04_青白釉塑贴螭龙纹倒流壶.glb" ios-src="./usdz/04_青白釉塑贴螭龙纹倒流壶.usdz" poster="./预览/04_青白釉塑贴螭龙纹倒流壶.png" alt="青白釉塑贴螭龙纹倒流壶" camera-controls auto-rotate rotation-per-second="16deg" shadow-intensity="1" exposure="0.95" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
+    <div class="meta"><b>04 元 · 青白釉塑贴螭龙纹倒流壶</b><span>6.0万面 ｜ 高 19cm ｜ GLB 1.85MB</span></div></div>
+
+  <div class="card"><model-viewer src="./glb/05_影青釉瓷三分炉.glb" ios-src="./usdz/05_影青釉瓷三分炉.usdz" poster="./预览/05_影青釉瓷三分炉.png" alt="景德镇窑影青釉瓷三分炉" camera-controls auto-rotate rotation-per-second="16deg" shadow-intensity="1" exposure="0.95" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
+    <div class="meta"><b>05 景德镇窑影青釉瓷三分炉</b><span>3.5万面 ｜ 高 18cm ｜ GLB 0.99MB</span></div></div>
+
+  <div class="card"><model-viewer src="./glb/06_青花缠枝花卉纹梅瓶.glb" ios-src="./usdz/06_青花缠枝花卉纹梅瓶.usdz" poster="./预览/06_青花缠枝花卉纹梅瓶.png" alt="青花缠枝花卉纹梅瓶" camera-controls auto-rotate rotation-per-second="16deg" shadow-intensity="1" exposure="0.95" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
+    <div class="meta"><b>06 青花缠枝花卉纹梅瓶</b><span>8.0万面 ｜ 高 34cm ｜ GLB 3.79MB</span></div></div>
+
+  <div class="card"><model-viewer src="./glb/07_青花云龙纹龙耳执壶.glb" ios-src="./usdz/07_青花云龙纹龙耳执壶.usdz" poster="./预览/07_青花云龙纹龙耳执壶.png" alt="青花云龙纹龙耳执壶" camera-controls auto-rotate rotation-per-second="16deg" shadow-intensity="1" exposure="0.95" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
+    <div class="meta"><b>07 青花云龙纹龙耳执壶</b><span>8.0万面 ｜ 高 30cm ｜ GLB 3.93MB</span></div></div>
+
+  <div class="card"><model-viewer src="./glb/08_青花镂空套瓶.glb" ios-src="./usdz/08_青花镂空套瓶.usdz" poster="./预览/08_青花镂空套瓶.png" alt="青花镂空套瓶" camera-controls auto-rotate rotation-per-second="16deg" shadow-intensity="1" exposure="0.95" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto"></model-viewer>
+    <div class="meta"><b>08 青花镂空套瓶</b><span>8.0万面 ｜ 高 36cm ｜ GLB 4.43MB</span></div></div>
+
+</div>
+<p class="hint">注：06–08 原文件夹没有器物名，按外观暂命名；尺寸是按器型估算的真实比例（单位米），可在 Blender 里等比缩放后重新导出。</p>
+</body>
+</html>
